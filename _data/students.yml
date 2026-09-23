@@ -1,4 +1,12 @@
 
+- name: Alban Gaydamour
+  type: engineer  
+  startYear: 2026
+  startMonth: October
+  endYear: 2027
+  endMonth: January
+  title: Development of C++/Qt tools and LLM dockerization for the automatic extraction of markers from medical reports
+  
 - name: Doriane Arzur
   type: phd  
   year: 2025
