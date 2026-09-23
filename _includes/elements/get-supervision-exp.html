@@ -179,11 +179,13 @@
     phd:        { label: "PhD",        color: getBsColor('text-primary'),  alpha: 0.85 },
     engineer:   { label: "Engineer",   color: getBsColor('text-success'),  alpha: 0.85 },
     internship: { label: "Internship", color: getBsColor('text-warning'),  alpha: 0.85 },
+    postdoc:    { label: "Post-Doc",   color: getBsColor('text-info'),  alpha: 0.85 }
   };
-
+	console.log(TYPE_META);
   // ── PATTERN FACTORY ───────────────────────────────────────────────────────
   function createPattern(ctx, type) {
     var meta = TYPE_META[type];
+	console.log(meta.color);
     var r = meta.color[0], g = meta.color[1], b = meta.color[2];
     var sz = 12;
     var pc = document.createElement('canvas');
@@ -199,7 +201,7 @@
       // Solid fill
       lc.fillStyle = fill;
       lc.fillRect(0, 0, sz, sz);
-    } else if (type === 'engineer') {
+    } else if (type === 'engineer' || type==='postdoc') {
       // Diagonal stripes //
       lc.fillStyle = dark;
       lc.fillRect(0, 0, sz, sz);

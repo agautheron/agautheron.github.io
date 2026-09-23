@@ -4,8 +4,16 @@
   startYear: 2026
   startMonth: October
   endYear: 2027
-  endMonth: January
+  endMonth: February
   title: Development of C++/Qt tools and LLM dockerization for the automatic extraction of markers from medical reports
+
+- name: Lana Neoricic-Maclot
+  type: postdoc
+  startYear: 2026
+  startMonth: February
+  endYear: 2028
+  endMonth: September
+  title: Post doctoral position in fluorescence guided cancer surgery
   
 - name: Doriane Arzur
   type: phd  
