@@ -1,7 +1,19 @@
-
 <script type="text/javascript" src="{{ base_path }}/assets/js/darkmode.js"></script>
 <script type="text/javascript" src="{{ base_path }}/assets/js/main.js"></script>
-<script type="text/javascript" src="{{ base_path }}/assets/js/assets/hal-bibliography-integrator/hal.js"></script>
-<script type="text/javascript" src="{{ base_path }}/assets/js/assets/hal-bibliography-integrator/hal-wordcloud.js"></script>
-<script type="text/javascript" src="{{ base_path }}/assets/js/assets/hal-bibliography-integrator/hal-artscore.js"></script>
-<script type="text/javascript" src="{{ base_path }}/assets/js/assets/hal-bibliography-integrator/hal-charts.js"></script>
+<script type="module">
+  import { hbi_start } from '{{ base_path }}/assets/js/assets/hal-bibliography-integrator/hal-bibliography-integrator.min.es.js';
+  import { hbi_plugin_wordcloud_start } from '{{ base_path }}/assets/js/assets/hal-bibliography-integrator/hal-bibliography-integrator-wordcloud.min.es.js';
+  import { hbi_plugin_charts_start } from '{{ base_path }}/assets/js/assets/hal-bibliography-integrator/hal-bibliography-integrator-charts.min.es.js';
+  import { hbi_plugin_artscore_start } from '{{ base_path }}/assets/js/assets/hal-bibliography-integrator/hal-bibliography-integrator-artscore.min.es.js';
+
+  // Each module throws when its container is missing, so only start those present on the page
+  const conf = hal_bibliography_integrator_conf;
+  const has = (id) => document.getElementById(id) !== null;
+  if (has('hal-bibliography-integrator')) {
+    // Plugins listen for the main module's events, register them first
+    if (has('hbi-plugin-wordcloud')) hbi_plugin_wordcloud_start(conf);
+    if (has('hbi-plugin-charts')) hbi_plugin_charts_start(conf);
+    hbi_plugin_artscore_start(conf);
+    hbi_start(conf);
+  }
+</script>

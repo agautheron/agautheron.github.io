@@ -22,3 +22,19 @@ All the website ready to be published is located inside the '_site' folder.
 1. Inside your home folder, run `chmod 755 -R public_html/`
 
 Finally, check that all works by going on creatis.insa-lyon.fr/~yourName/
+
+
+## Course slides (Slidev)
+
+Decks live in `slides/<INSTITUTION>/<course>/slides.md` (e.g. `slides/CPE/reco3d`; use one more level for several decks in a course, e.g. `slides/CPE/opto-elec/led`). Build them into `courses/<INSTITUTION>/<course>/`, mirroring the `/teaching/<INSTITUTION>/<course>` permalinks (served by Jekyll as static files):
+
+```
+cd slides
+npm install
+npm run dev -- CPE/reco3d     # live preview
+npm run build             # all decks   (or: npm run build -- CPE/reco3d)
+```
+
+Then link from a `_teaching/*.md` page (permalink `/teaching/<INSTITUTION>/<course>`, e.g. `/teaching/CPE/reco3d`) with `[Slides]({{ site.baseurl }}/courses/<INSTITUTION>/<course>/)`.
+
+`courses/` is git-ignored: the workflow `.github/workflows/pages.yml` builds the decks and Jekyll on every push to `master`. In the repo settings, set Pages > Source to "GitHub Actions".

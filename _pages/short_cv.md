@@ -7,4 +7,6 @@ He successfully defended his Ph.D thesis on the 8th of December 2022.
 
 In 2023, **AG** was appointed as a 18-month post-doctoral fellow in the [BIOSPEC - Research Project](https://manutech-sleight.com/research-innovation/sleight-s-research-projects/biospec-research-project-277559.kjsp) funded by the [Manutech Sleight Graduate School](https://manutech-sleight.com/). He was member of the Image team ([LHC](https://laboratoirehubertcurien.univ-st-etienne.fr/en/index.html), Saint-Etienne) and the MAGICS team ([CREATIS](https://www.creatis.insa-lyon.fr/site7/fr/node/46932), Lyon).<br/>
 
-In September 2024, he started an Assistant Professor position, with teaching at [CPE Lyon](https://www.cpe.fr) and research in the MAGICS team ([CREATIS](https://www.creatis.insa-lyon.fr/site/), Lyon).
+Between September 2024 and August 2026, <span class="semi-bold">AG</span> was at a Teaching-Researcher position, with teaching at [CPE Lyon](https://www.cpe.fr) and research in the MAGICS team ([CREATIS](https://www.creatis.insa-lyon.fr/site7/fr/node/46932), Lyon).
+
+In September 2026, he started an Assistant Professor position, with teaching at [Polytech Lyon1, GBM](https://polytech.univ-lyon1.fr/formation/cycle-ingenieur/genie-biomedical/genie-biomedical-par-cursus-classique) and research in the MAGICS team ([CREATIS](https://www.creatis.insa-lyon.fr/site7/fr/node/46932), Lyon).

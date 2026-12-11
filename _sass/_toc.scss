@@ -1,0 +1,66 @@
+/* ==========================================================================
+   RIGHT SIDEBAR: PAGE TABLE OF CONTENTS
+   ========================================================================== */
+
+.toc {
+  position: sticky;
+  top: 65px;
+  max-height: calc(100vh - 85px);
+  overflow-y: auto;
+  font-size: 0.85em;
+  text-align: left;
+  line-height: 1.3;
+  opacity: 0.75;
+  transition: opacity 0.2s ease-in-out;
+
+  &:hover {
+    opacity: 1;
+  }
+
+  &:empty {
+    display: none;
+  }
+
+  .toc__title {
+    margin: 0 0 0.6em;
+    font-size: 0.9em;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-left: 2px solid var(--card-color);
+  }
+
+  li {
+    margin: 0;
+  }
+
+  a {
+    display: block;
+    padding: 0.25em 0 0.25em 0.8em;
+    margin-left: -2px;
+    border-left: 2px solid transparent;
+    color: var(--main-text-color);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--link-color);
+    }
+
+    &.active {
+      border-left-color: var(--link-color);
+      color: var(--link-color);
+      font-weight: 600;
+    }
+  }
+
+  .toc__sub a {
+    padding-left: 1.6em;
+    font-size: 0.95em;
+  }
+}

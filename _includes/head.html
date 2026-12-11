@@ -37,10 +37,10 @@
 <!-- MAIN STYLE SHEET-->
 <link rel="stylesheet" href="{{ base_path }}/assets/css/main.css">
 <!-- HAL PUBLICATION STYLE -->
-<link rel="stylesheet" href="{{ base_path }}/assets/css/assets/hal-bibliography-integrator/hal.min.css">
-<link rel="stylesheet" href="{{ base_path }}/assets/css/assets/hal-bibliography-integrator/hal-wordcloud.min.css">
-<link rel="stylesheet" href="{{ base_path }}/assets/css/assets/hal-bibliography-integrator/hal-artscore.min.css">
-<link rel="stylesheet" href="{{ base_path }}/assets/css/assets/hal-bibliography-integrator/hal-charts.min.css">
+<link rel="stylesheet" href="{{ base_path }}/assets/css/assets/hal-bibliography-integrator/hal-bibliography-integrator.css">
+<link rel="stylesheet" href="{{ base_path }}/assets/css/assets/hal-bibliography-integrator/hal-bibliography-integrator-wordcloud.css">
+<link rel="stylesheet" href="{{ base_path }}/assets/css/assets/hal-bibliography-integrator/hal-bibliography-integrator-artscore.css">
+<link rel="stylesheet" href="{{ base_path }}/assets/css/assets/hal-bibliography-integrator/hal-bibliography-integrator-charts.css">
 
 
 <!-- SCRIPTS -->
@@ -62,16 +62,22 @@
     };
 </script>
 <!-- LOAD MATH JAX-->
-<script type="text/javascript" id="MathJax-script" async
+<script type="text/javascript" id="MathJax-script" defer
     src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+<!-- CHART.JS (required by the HBI charts plugin) -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script>window.Chart4 = window.Chart;</script>
 <!-- LOAD HAL PUBLICATION SCRIPTS -->
 <script type="text/javascript">
-    const hal_integrator_config = {
+    const hal_bibliography_integrator_conf = {
         "id": "{{ site.data.author.hal }}",
         "onLoad": "{{ site.data.author.hal-init}}",
         "typeList": {{site.data.author.hal-list}},
+        "doit": true,
+        "debug": false,
         "plugins": {
             "artscore": {
+                "doit": true,
                 "scimago": {
                     "Systems & Control Letters": "Systems and Control Letters",
                 },
@@ -82,8 +88,9 @@
                     "apiKey": "36560fb4d1dd234bc887a88167a99237",
                 }
             },
-			"wordcloud": {},
+			"wordcloud": { "doit": true },
 			"charts": {
+				"doit": true,
 				"show":{{site.data.author.hal-metrics}},
 				"scopus": {
 					"apiKey": "ba28b7b16741bdbc327b34c7b8a8ee24",

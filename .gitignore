@@ -2,3 +2,7 @@ _site/
 Gemfile.lock
 *.lock
 .DS_Store
+/_includes/elements/get-teaching-exp2.html.backup
+
+# built by CI from slides/
+/courses/

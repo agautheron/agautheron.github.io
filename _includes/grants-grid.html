@@ -1,0 +1,47 @@
+<div class="grants-grid">
+{% assign grants = site.grants | sort: "start" | reverse %}
+{% for g in grants %}
+
+  {%- assign role_lc = g.role | downcase | strip -%}
+  {%- if role_lc == "pi" or role_lc contains "lead" -%}
+    {%- assign grant_class = "grant--lead" -%}
+  {%- elsif role_lc contains "co" -%}
+    {%- assign grant_class = "grant--co" -%}
+  {%- else -%}
+    {%- assign grant_class = "grant--part" -%}
+  {%- endif -%}
+
+  <a class="grant-card {{ grant_class }}" href="{{ g.url | relative_url }}">
+    <div class="grant-body">
+      <h3 class="grant-title">{{ g.title }}</h3>
+
+      <div class="grant-tags">
+        {% if g.funder %}<span class="tag">{{ g.funder }}</span>{% endif %}
+        {% if g.role %}<span class="tag">{{ g.role }}</span>{% endif %}
+      </div>
+
+      {% if g.leader %}
+        <div class="grant-meta">
+          <span class="meta-label">Leader</span>
+          <span class="meta-value">{{ g.leader }}</span>
+        </div>
+      {% endif %}
+
+      {% if g.co_leaders and g.co_leaders.size > 0 %}
+        <div class="grant-meta">
+          <span class="meta-label">
+            {% if g.co_leaders.size == 1 %}Co-leader{% else %}Co-leaders{% endif %}
+          </span>
+          <span class="meta-value">{{ g.co_leaders | join: ", " }}</span>
+        </div>
+      {% endif %}
+    </div>
+
+    <div class="grant-footer">
+      <span>{{ g.start }}{% if g.end %}–{{ g.end }}{% endif %}</span>
+      {% if g.amount %}<span>{{ g.amount }}</span>{% endif %}
+    </div>
+  </a>
+
+{% endfor %}
+</div>

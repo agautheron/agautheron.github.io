@@ -2,7 +2,9 @@
 title: "Biomedical Engineering Project"
 collection: teaching
 year: "Graduate course"
-permalink: /teaching/2021-projetS9
+permalink: /teaching/UCBL/2021-projetS9
+redirect_from:
+  - /teaching/2021-projetS9
 institution: "Polytech Lyon"
 program: "Msc Biomedical Eng."
 date: 2021-10-01

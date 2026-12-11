@@ -46,22 +46,99 @@ author_profile: true
 <!-- 
 <h2>Teaching Experience</h2> -->
 
+{%- assign teaching_sorted = site.teaching | sort: "date" | reverse -%}
+{%- assign teaching_by_inst = teaching_sorted | group_by: "institution" -%}
+
+<div class="main-submenu">
+<ul>
+  <li><a href="#statistics"><i class="fas fa-chart-bar"></i><span>Statistics</span></a></li>
+  <li><a href="#courses"><i class="fas fa-chalkboard-teacher"></i><span>Courses</span></a>
+    <ul>
+      {%- for group in teaching_by_inst %}
+      {%- assign inst_slug = group.name | slugify -%}{%- if group.name contains "Optique" -%}{%- assign inst_slug = "IOGS" -%}{%- endif -%}
+      <li><a href="#{{ inst_slug }}"><i class="fas fa-university"></i><span>{% if inst_slug == "IOGS" %}IOGS{% else %}{{ group.name }}{% endif %}</span></a></li>
+      {%- endfor %}
+    </ul>
+  </li>
+</ul>
+</div>
+
+<div class="main-content" markdown="1">
 {% include base_path %}
-{% include elements/get-teaching-exp2.html %}
-<!-- 
-<h2>Courses</h2>
+<h1>Teaching</h1>
 
+<h2 id="courses">Courses</h2>
 
-
+<div class="inst-tabs">
+<div class="inst-tab-list" role="tablist">
+{%- for group in teaching_by_inst %}
+{%- assign inst_slug = group.name | slugify -%}{%- if group.name contains "Optique" -%}{%- assign inst_slug = "IOGS" -%}{%- endif -%}
+<a href="#{{ inst_slug }}" class="inst-tab{% if forloop.first %} active{% endif %}" role="tab" data-panel="panel-{{ inst_slug }}"><i class="fas fa-university"></i> {% if inst_slug == "IOGS" %}IOGS{% else %}{{ group.name }}{% endif %} <span class="inst-count">{{ group.items | size }}</span></a>
+{%- endfor %}
+</div>
+<div class="inst-tab-content">
+{% for group in teaching_by_inst %}
+{%- assign inst_slug = group.name | slugify -%}{%- if group.name contains "Optique" -%}{%- assign inst_slug = "IOGS" -%}{%- endif -%}
+<div class="inst-panel{% if forloop.first %} active{% endif %}" id="panel-{{ inst_slug }}" role="tabpanel">
+<h3 id="{{ inst_slug }}"><i class="fas fa-university"></i> {{ group.name }}</h3>
 {% capture accordion_items %}
-{% for course in site.teaching %}
+{% for course in group.items %}
 	  {%- assign course_url = course.url | relative_url -%}
 		{{course.title}};<i class="fas fa-university"></i> {{course.institution}}<br><i class="fas fa-solid fa-graduation-cap"></i><em> {{course.year}}, {{course.program}}</em><br><br>{{course.description}}<br><br><a href="{{course_url}}"><i class="fas fa-chalkboard"></i> Course webpage</a>
 {% endfor %}
 {% endcapture %}
-{% include elements/accordion.html id="accordiontest"%}
+{% include elements/accordion.html id=inst_slug %}
+</div>
+{% endfor %}
+</div>
+</div>
 
- -->
+<style>
+.inst-tabs { display: flex; gap: 1.5em; align-items: flex-start; margin: 1em 0 2em; }
+.inst-tab-list { flex: 0 0 14em; display: flex; flex-direction: column; border-right: 2px solid var(--card-color); }
+.inst-tab { display: flex; align-items: center; gap: 0.5em; padding: 0.6em 0.8em; margin-right: -2px; border-right: 2px solid transparent;
+  color: var(--main-text-color); text-decoration: none; line-height: 1.25; }
+.inst-tab:hover { color: var(--link-color); }
+.inst-tab.active { border-right-color: var(--link-color); color: var(--link-color); font-weight: 600; }
+.inst-count { margin-left: auto; font-size: 0.75em; opacity: 0.7; }
+.inst-tab-content { flex: 1; min-width: 0; }
+.inst-panel { display: none; }
+.inst-panel.active { display: block; }
+.inst-panel > h3 { margin-top: 0; }
+@media (max-width: 700px) {
+  .inst-tabs { flex-direction: column; }
+  .inst-tab-list { flex: none; flex-direction: row; flex-wrap: wrap; border-right: 0; border-bottom: 2px solid var(--card-color); width: 100%; }
+  .inst-tab { border-right: 0; margin-right: 0; border-bottom: 2px solid transparent; margin-bottom: -2px; }
+  .inst-tab.active { border-bottom-color: var(--link-color); }
+}
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".inst-tab"));
+  var panels = Array.prototype.slice.call(document.querySelectorAll(".inst-panel"));
+  if (!tabs.length) return;
+  function show(panelId) {
+    tabs.forEach(function (t) { t.classList.toggle("active", t.dataset.panel === panelId); });
+    panels.forEach(function (p) { p.classList.toggle("active", p.id === panelId); });
+  }
+  tabs.forEach(function (t) {
+    t.addEventListener("click", function (e) { e.preventDefault(); show(t.dataset.panel); history.replaceState(null, "", t.getAttribute("href")); });
+  });
+  // links to an institution (side menu, direct URL) open the matching tab
+  function fromHash() {
+    var el = location.hash ? document.getElementById(location.hash.slice(1)) : null;
+    var panel = el && el.closest(".inst-panel");
+    if (panel) { show(panel.id); el.scrollIntoView(); }
+  }
+  window.addEventListener("hashchange", fromHash);
+  fromHash();
+});
+</script>
+
+<h2 id="statistics">Statistics</h2>
+{% include elements/get-teaching-exp2.html %}
+
+</div>
 <!--
 <h2>Courses</h2>
 {% for post in site.teaching reversed %}

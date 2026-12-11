@@ -2,7 +2,9 @@
 title: "Light Scattering for Material Appearence"
 collection: teaching
 year: "Graduate course"
-permalink: /teaching/2023-light-scattering
+permalink: /teaching/IOGS/2023-light-scattering
+redirect_from:
+  - /teaching/2023-light-scattering
 institution: "Institut d'Optique Graduate School"
 program: "MSc Eng"
 date: 2023-01-27

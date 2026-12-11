@@ -1,0 +1,23 @@
+:root { --slidev-theme-primary: #0087cc; }
+
+/* ---- CPE layout (slides converted from the original pptx) ---- */
+.ab { position: absolute; box-sizing: border-box; margin: 0; }
+.slidev-layout.cpe { padding: 0; position: relative; overflow: hidden; font-size: 1em; }
+.slidev-layout.cpe .cpe-banner { position: absolute; left: 639px; top: 0; width: 361px; height: 288.8px; }
+.slidev-layout.cpe .cpe-logo { position: absolute; left: 718.4px; top: 675.5px; width: 160.2px; height: 53.7px; }
+.slidev-layout.cpe .cpe-num { position: absolute; left: 880px; width: 70px; top: 700px; text-align: right; font-size: 15px; color: #8a8a99; }
+.ab { font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif; }
+.ab span:not([class]) { white-space: pre-wrap; }
+.ab { tab-size: 100px; -moz-tab-size: 100px; }
+.ab p { margin: 0; }
+.slidev-layout.cpe .cpe-flow { position: relative; padding: 32px 40px 70px 36px; font-size: 0.78em; }
+.slidev-layout.cpe-title { padding: 0; position: relative; overflow: hidden; }
+.slidev-layout.cpe-title .ct-bg { position: absolute; inset: 0; width: 1000px; height: 750px; }
+.slidev-layout.cpe-title .ct-box { position: absolute; left: 75px; top: 369px; width: 823px; height: 244px; background: #fff; }
+.slidev-layout.cpe-title .ct-logo { position: absolute; left: 46.8px; top: 59.3px; width: 300px; height: 82.6px; }
+.slidev-layout.cpe-title .ct-univ { position: absolute; left: 855px; top: 662px; width: 103.5px; height: 65.7px; }
+.slidev-layout.cpe-title .cpe-flow { position: relative; }
+.slidev-layout.cpe .cpe-flow p, .slidev-layout.cpe .cpe-flow li { margin: 0.1em 0; }
+.slidev-layout.cpe .cpe-flow ul { margin: 0.15em 0; padding-left: 1.4em; }
+.slidev-layout.cpe .cpe-flow { font-size: 0.7em; line-height: 1.3; }
+.ab .katex, .ab .katex * { white-space: nowrap !important; }

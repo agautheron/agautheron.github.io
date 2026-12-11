@@ -1,0 +1,25 @@
+---
+layout: default
+---
+
+<div class="main-content">
+  <p><a href="{{ '/grants/' | relative_url }}">&larr; All grants</a></p>
+  <h1>{{ page.title }}</h1>
+  {% if page.subtitle %}<p class="grant-subtitle">{{ page.subtitle }}</p>{% endif %}
+
+  <div class="grant-tags">
+    {% if page.funder %}<span class="tag">{{ page.funder }}</span>{% endif %}
+    {% if page.role %}<span class="tag">{{ page.role }}</span>{% endif %}
+  </div>
+
+  <ul class="grant-details">
+    {% if page.start %}<li><strong>Period:</strong> {{ page.start }}{% if page.end %}–{{ page.end }}{% endif %}</li>{% endif %}
+    {% if page.amount %}<li><strong>Amount:</strong> {{ page.amount }}</li>{% endif %}
+    {% if page.leader %}<li><strong>Leader:</strong> {{ page.leader }}</li>{% endif %}
+    {% if page.co_leaders and page.co_leaders.size > 0 %}<li><strong>Co-leaders:</strong> {{ page.co_leaders | join: ", " }}</li>{% endif %}
+    {% if page.partners and page.partners.size > 0 %}<li><strong>Partners:</strong> {{ page.partners | join: ", " }}</li>{% endif %}
+    {% if page.website %}<li><a href="{{ page.website }}">Project page</a></li>{% endif %}
+  </ul>
+
+  {{ content }}
+</div>

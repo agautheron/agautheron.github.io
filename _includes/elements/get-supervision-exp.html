@@ -49,6 +49,8 @@
 
 <!-- Gantt chart — Supervision — Chart.js 3.x -->
 <script src="https://cdn.jsdelivr.net/npm/chart.js@3.1.1/dist/chart.min.js"></script>
+<!-- keep this Chart.js 3 under its own name: it must not replace the global Chart (4.x) used by the HBI charts plugin -->
+<script>window.Chart3 = window.Chart; window.Chart = window.Chart4 || window.Chart;</script>
 
 <style>
   #gantt-wrapper {
@@ -263,7 +265,7 @@
       var ds  = chart.data.datasets[0];
       var meta = chart.getDatasetMeta(0);
       lc.save();
-      lc.font = '600 10px ' + (Chart.defaults.font.family || 'sans-serif');
+      lc.font = '600 10px ' + (Chart3.defaults.font.family || 'sans-serif');
       // Lire la couleur depuis un élément DOM pour résoudre les variables SCSS compilées
     var _probe = document.createElement('span');
     _probe.style.cssText = 'position:absolute;visibility:hidden;color:var(--main-text-color)';
@@ -296,7 +298,7 @@
     return c || '#333333';
   })();
 
-  var ganttChart = new Chart(ctx, {
+  var ganttChart = new Chart3(ctx, {
     type: 'bar',
     data: { datasets: [singleDataset] },
     options: {

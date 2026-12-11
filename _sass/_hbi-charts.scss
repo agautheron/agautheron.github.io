@@ -1,0 +1,31 @@
+/* ==========================================================================
+   HBI CHARTS PLUGIN (follows the light/dark theme variables)
+   ========================================================================== */
+
+#hbi-plugin-charts {
+  .hbi-charts-card,
+  .hbi-charts-metric-card {
+    background: var(--card-color);
+    border-color: var(--main-text-color);
+    color: inherit;
+  }
+
+  .hbi-charts-section-title {
+    border-bottom-color: var(--main-text-color);
+  }
+
+  .hbi-charts-cites-year,
+  .hbi-charts-cites-year strong,
+  .hbi-charts-loading {
+    color: inherit;
+  }
+
+  .hbi-charts-legend-line:after {
+    border-color: var(--card-color);
+  }
+}
+
+/* the section titles are also used outside the charts container (e.g. the "Verbatim" title above the word cloud) */
+.hbi-charts-section-title {
+  border-bottom-color: var(--main-text-color);
+}

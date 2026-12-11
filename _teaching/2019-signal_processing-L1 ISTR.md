@@ -2,7 +2,9 @@
 title: "Basics of Signal Processing"
 collection: teaching
 year: "Undergraduate course"
-permalink: /teaching/2019-TdS-ISTR
+permalink: /teaching/UCBL/2019-TdS-ISTR
+redirect_from:
+  - /teaching/2019-TdS-ISTR
 institution: "ISTR Lyon"
 program: "D.E. Audioprothésiste"
 date: 2019-09-30

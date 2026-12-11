@@ -2,7 +2,9 @@
 title: "Sensors and Instrumentation"
 collection: teaching
 year: "Undergraduate course"
-permalink: /teaching/2019-CIM
+permalink: /teaching/UCBL/2019-CIM
+redirect_from:
+  - /teaching/2019-CIM
 institution: "Polytech Lyon"
 program: "Msc Biomedical Eng."
 date: 2019-12-30

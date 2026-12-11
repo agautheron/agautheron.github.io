@@ -199,8 +199,8 @@ These results are the subject of a paper currently in progress.
 ## Scientific Production <a name="publis"></a> 
 ---
 
-### <span style="margin-left:3rem">Verbatim</span>
-<div id="hal-wordcloud-integrator"></div>
+<div class="hbi-charts-section-title">Verbatim</div>
+<div id="hbi-plugin-wordcloud"></div>
 <div id="hal-bibliography-integrator" style="display:none"></div>
 ### <span style="margin-left:3rem">[Details](publications)</span>
 
@@ -238,7 +238,7 @@ The content of these courses is detailed in the links.
       <th>Level</th>
     </tr>
     <tr style="border: dashed 1px">
-      <!--<td><a href="./teaching/2023-light-scattering">Light Scattering for Material Appearance</a></td>-->
+      <!--<td><a href="./teaching/IOGS/2023-light-scattering">Light Scattering for Material Appearance</a></td>-->
       <td>Colorimetry Practical Session-Project</td>
       <td>IOGS</td>
       <td>20h (Pratical Session-Project) + 2h (Pitch rehearsal)</td>
@@ -284,19 +284,19 @@ The content of these courses is detailed in the links.
       <th>Level</th>
     </tr>
     <tr style="border: dashed 1px">
-      <td><a href="./teaching/2019-CIM">Sensors and Instrumentation</a></td>
+      <td><a href="./teaching/UCBL/2019-CIM">Sensors and Instrumentation</a></td>
       <td>Polytech Lyon</td>
       <td>18h (Theorical Sessions) <br> + 12h (Practical Sessions)</td>
       <td>undergraduation year (equivalent L3)</td>
     </tr>
     <tr style="border: dashed 1px">
-      <td><a href="./teaching/2021-projetS9">Biomedical Engineering Project</a></td>
+      <td><a href="./teaching/UCBL/2021-projetS9">Biomedical Engineering Project</a></td>
       <td>Polytech Lyon</td>
       <td>12h (Theorical Sessions)</td>
       <td>graduation year (M2)</td>
     </tr>
     <tr style="border: dashed 1px">
-      <td><a href="./teaching/2023-light-scattering">Light Scattering for Material Appearance</a></td>
+      <td><a href="./teaching/IOGS/2023-light-scattering">Light Scattering for Material Appearance</a></td>
       <td>IOGS</td>
       <td>1h (Lecture) + 3h (Theorical Session)</td>
       <td>graduation year (M2)</td>
@@ -318,25 +318,25 @@ These teachings were realized between October 2019 and June 2022 in the framewor
       <th>Level</th>
     </tr>
     <tr style="border: dashed 1px">
-      <td><a href="h./teaching/2019-TdS-ISTR">Basics of Signal Processing</a></td>
+      <td><a href="./teaching/UCBL/2019-TdS-ISTR">Basics of Signal Processing</a></td>
       <td>ISTR Audioprothesist</td>
       <td>50h (Practical Sessions)</td>
       <td>1st year (equivalent L1)</td>
     </tr>
     <tr style="border: dashed 1px">
-      <td><a href="./teaching/2021-enum-ISTR">Digital Electronics</a></td>
+      <td><a href="./teaching/UCBL/2021-enum-ISTR">Digital Electronics</a></td>
       <td>ISTR Audioprothesist</td>
       <td>32h (Practical Sessions)</td>
       <td>1st year (equivalent L1)</td>
     </tr>
     <tr style="border: dashed 1px">
-      <td><a href="./teaching/2019-CIM">Sensors and Instrumentation</a></td>
+      <td><a href="./teaching/UCBL/2019-CIM">Sensors and Instrumentation</a></td>
       <td>Polytech Lyon</td>
       <td>31.5h (Theorical Sessions) <br> + 32h (Practical Sessions)</td>
       <td>undergraduation year (equivalent L3)</td>
     </tr>
     <tr style="border: dashed 1px">
-      <td><a href="./teaching/2021-projetS9">Biomedical Engineering Project</a></td>
+      <td><a href="./teaching/UCBL/2021-projetS9">Biomedical Engineering Project</a></td>
       <td>Polytech Lyon</td>
       <td>16h (Theorical Sessions)</td>
       <td>graduation year (M2)</td>

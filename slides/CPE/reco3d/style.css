@@ -1,0 +1,72 @@
+:root {
+  --slidev-theme-primary: #0087cc;
+}
+
+.slidev-layout h1 {
+  color: #0087cc;
+  font-size: 1.7em;
+  margin-bottom: 0.4em;
+}
+
+.slidev-layout {
+  font-size: 0.95em;
+}
+
+.sub {
+  font-size: 0.55em;
+  font-weight: normal;
+  opacity: 0.75;
+}
+
+.red {
+  color: #d00;
+}
+
+.blue {
+  color: #0087cc;
+}
+
+.small {
+  font-size: 0.8em;
+}
+
+.tiny {
+  font-size: 0.65em;
+}
+
+.fig {
+  display: block;
+  margin: 0 auto;
+}
+
+.row {
+  display: flex;
+  gap: 1em;
+  align-items: center;
+  justify-content: center;
+}
+
+.row > * {
+  flex: 1;
+  min-width: 0;
+}
+
+.row img {
+  width: 100%;
+}
+
+table.data {
+  border-collapse: collapse;
+  margin: 0 auto;
+}
+
+table.data th,
+table.data td {
+  border: 1px solid #888;
+  padding: 0.25em 0.6em;
+  text-align: center;
+}
+
+table.data th {
+  background: #e6f3fb;
+}

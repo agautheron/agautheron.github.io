@@ -4,8 +4,17 @@ title: "Research"
 author_profile: true
 permalink: /research/
 ---
-
-<h1>My Research in Multimodal Biomedical Optics</h1>
+<div class="main-submenu">
+<!--<p style="margin-bottom: 0;"><strong>Content</strong>:</p>-->
+<ul>
+  <li><a href="#research"><i class="fas fa-search"></i><span>Research interests</span></a></li>
+  <li><a href="#mentoring"><i class="fa-solid fa-people-group"></i><span>Mentoring</span></a></li>
+  <li><a href="#grants"><i class="fa-solid fa-briefcase"></i><span>Grants</span></a></li>
+  <li><a href="#papers"><i class="fa-solid fa-file-pen"></i><span>Publications</span></a></li>
+</ul>
+</div>
+<div class="main-content" markdown="1">
+<h1>My Research in Multimodal Biomedical Optics<a name="research"></a></h1>
 <!-- Import Hero Section -->
 <!-- <div class="container clearfix"> -->
 <div class="container clearfix"><div class="row flex-column-reverse flex-md-row">
@@ -21,89 +30,21 @@ permalink: /research/
 <!-- </div> -->
 
 <!-- Supervision Section -->
-<h1>Supervision</h1>
+<h1>Mentoring<a name="mentoring"></a></h1>
 {% include base_path %}
 {% include elements/get-supervision-exp.html %}
 
-<!-- Funds Raised Section -->
-<h1 id="projects">Funds Raised</h1>
-<div class="container projects-container clearfix">
-  <div>
-    <h2>{{ site.projects_title | default: "Current Funded Projects" }}</h2><br/>
-    {% for project in site.data.projects %}
-      {% if project.done!=true %}
-        {% if forloop.first == false %}
-          <hr>
-        {% endif %}
-        <div class="row jumbotron col-sm-12 col-xs-12">
-          <div>
-            {%- if project.link -%}
-            <h4><a href="https://{{project.link}}" target="_blank" class="project-link">{{ project.acronym }}</a></h4>
-            {%- else -%}
-            <h4>{{ project.acronym }}</h4>
-            {%- endif -%}
-            {%- if project.name -%}
-              <h5>{{ project.name }}</h5><br/>
-            {%- endif -%}
-            <p>
-              {% if project.pi_url %}
-              PI: <a href="https://{{project.pi_url}}" target="_blank" class="project-link"> {{project.pi}}</a><br/>
-              Funding: {{project.funding}}<br/>
-              Year: {{project.years}}<br/>
-              {% else %}
-              PI: {{project.pi}}<br/>
-              Funding: {{project.funding}}<br/>
-              Year: {{project.years}}<br/>
-              <em>My Status: {{project.status}}</em><br/>
-              {% endif %}
-              {%- if project.website -%}
-                Website: <a href="https://{{ project.website }}" target="_blank" class="project-link">{{ project.website }}</a><br/>
-              {%- endif -%}
-            </p>
-          </div>
-        </div>
-      {% endif %}
-    {% endfor %}
-  </div><br/>
-  <div>
-    <h2>{{ site.projects_title | default: "Past Funded Projects" }}</h2><br/>
-    {% for project in site.data.projects %}
-      {% if project.done %}
-        {% if forloop.first == false %}
-          <hr>
-        {% endif %}
-        <div class="row jumbotron col-sm-12 col-xs-12">
-          <div>
-            <h4>{{ project.acronym }}</h4>
-            {%- if project.name -%}
-              <h5>{{ project.name }}</h5><br/>
-            {%- endif -%}
-            <p>
-              {% if project.pi_url %}
-              PI: <a href="{{project.pi_url}}" target="_blank" class="project-link"> {{project.pi}}</a><br/>
-              Funding: {{project.funding}}<br/>
-              Year: {{project.years}}<br/>
-              {% else %}
-              PI: {{project.pi}}<br/>
-              Funding: {{project.funding}}<br/>
-              Year: {{project.years}}<br/>
-              <em>My Status: {{project.status}}</em><br/>
-              {% endif %}
-              {%- if project.website -%}
-                Website: <a href="https://{{ project.website }}" target="_blank" class="project-link">{{ project.website }}</a><br/>
-              {%- endif -%}
-            </p>
-          </div>
-        </div>
-      {% endif %}
-    {% endfor %}
-  </div>
-</div>
+<!-- Grants Section -->
+<h1 id="grants">Grants<a name="grants"></a></h1>
+{% include grants-grid.html %}
 
 <!-- Scientific Production Section -->
-<h1>Scientific Production</h1>
-<h4 style="margin-left:3rem">Verbatim</h4>
-<div id="hal-wordcloud-integrator"></div>
+<h1>Scientific Production<a name="papers"></a></h1>
+<div class="hbi-charts-section-title">Verbatim</div>
+<div id="hbi-plugin-wordcloud"></div>
+<div id="hbi-plugin-charts"></div>
 <div id="hal-bibliography-integrator" style="display:none"></div><br/>
 <a href="/publications/"><span style="margin-left:3rem">Details</span></a>
 <br/><br/>
+</div>
+

@@ -2,12 +2,15 @@
 title: "Digital Electronics"
 collection: teaching
 type: "Undergraduate course"
-permalink: /teaching/2021-enum-ISTR
+permalink: /teaching/UCBL/2021-enum-ISTR
+redirect_from:
+  - /teaching/2021-enum-ISTR
 venue: "ISTR Lyon, D.E. Audioprothésiste"
 date: 2019-10-01
 end_date: 2021-06-16
 location: "Lyon, France"
 visible: true
+institution: "ISTR Lyon"
 ---
 The objective of the digital electronics module for audioprosthesists is to provide them with a base of knowledge in electronics. 
 It follows an analog electronics module where the theoretical bases (voltage, current, etc..) and practices (handling of instruments) are taught. 

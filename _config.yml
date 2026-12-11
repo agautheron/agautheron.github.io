@@ -5,6 +5,8 @@ encoding : "utf-8"
 
 # Build settings
 exclude:
+  - slides
+  - node_modules
   - LICENSE
   - Gemfile
   - Gemfile.lock
@@ -30,6 +32,9 @@ projects_c_icon : assets/img/c.png
 
 # Collections
 collections:
+  grants:
+    output: true
+    permalink: /:collection/:path/
   teaching:
     output: true
     permalink: /:collection/:path/

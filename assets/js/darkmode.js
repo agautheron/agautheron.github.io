@@ -106,3 +106,63 @@ if (theme === "dark") {
 	document.getElementById("theme-toggle").innerHTML = "Dark Mode";
 }
 */
+
+// Keep Chart.js (HBI charts plugin) in sync with the theme
+function applyChartTheme() {
+	if (typeof Chart === "undefined") return;
+	// same color as the "Citations per year" section title
+	const title = Array.from(document.querySelectorAll(".hbi-charts-section-title")).find(function (el) {
+		return el.textContent.trim() === "Citations per year";
+	});
+	// the title is not in the page yet: nothing to copy, the observer below calls us again
+	if (!title) return;
+	const text = getComputedStyle(title).color;
+	Chart.defaults.color = text;
+	Chart.defaults.plugins.legend.labels.color = text;
+	// HTML legends and metric cards drawn by the plugin
+	document.querySelectorAll("#hbi-plugin-charts .hbi-charts-legend-item, #hbi-plugin-charts .hbi-charts-card-title, #hbi-plugin-charts .hbi-charts-metric-label, #hbi-plugin-charts .hbi-charts-metric-sub").forEach(function (el) {
+		el.style.color = text;
+	});
+	Object.values(Chart.instances).forEach(function (chart) {
+		// edit the plain config object: chart.options is a read-through proxy
+		const options = chart.config.options = chart.config.options || {};
+		Object.keys(options.scales || {}).forEach(function (key) {
+			const scale = options.scales[key];
+			scale.ticks = Object.assign(scale.ticks || {}, { color: text });
+			if (scale.title) scale.title.color = text;
+			// axis line and tick marks
+			scale.border = Object.assign(scale.border || {}, { color: text });
+			scale.grid = Object.assign(scale.grid || {}, { tickColor: text });
+		});
+		options.plugins = options.plugins || {};
+		options.plugins.legend = options.plugins.legend || {};
+		options.plugins.legend.labels = Object.assign(options.plugins.legend.labels || {}, { color: text });
+		chart.data.datasets.forEach(function (dataset) {
+			if (dataset.type === "line") {
+				dataset.borderColor = text;
+				dataset.backgroundColor = text;
+				dataset.pointBackgroundColor = text;
+			}
+		});
+		chart.update();
+	});
+}
+
+document.addEventListener("DOMContentLoaded", applyChartTheme);
+document.addEventListener("hbiMainDone", applyChartTheme);
+new MutationObserver(applyChartTheme).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", applyChartTheme);
+
+// The charts are built asynchronously: theme them as soon as the citations section is in the page
+const chartsReadyObserver = new MutationObserver(function () {
+	const done = Array.from(document.querySelectorAll(".hbi-charts-section-title")).some(function (el) {
+		return el.textContent.trim() === "Citations per year";
+	});
+	if (done && Object.keys(Chart.instances).length) {
+		applyChartTheme();
+		chartsReadyObserver.disconnect();
+	}
+});
+document.addEventListener("DOMContentLoaded", function () {
+	chartsReadyObserver.observe(document.body, { childList: true, subtree: true });
+});
