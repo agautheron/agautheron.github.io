@@ -10,6 +10,7 @@ program: "MSc Eng"
 date: 2023-01-27
 location: "Saint-Etienne, France"
 visible: true
+knowledge: light_scattering
 description: The objective of this master course is to present and explain the physical mechanisms of light scattering, as well as modeling methods to predict the propagation of light in scattering media in the radiative transfer approximation.
 
 ---

@@ -8,6 +8,7 @@ program: "PSM, 4th year (S8)"
 date: 2024-09-01
 location: "Lyon, France"
 visible: true
+knowledge: synthese_filtres
 description: Overview of the module and synthesis of digital filters (linear-phase FIR filters with windows, frequency sampling and equiripple design; IIR filters from analog prototypes and the bilinear transform).
 ---
 

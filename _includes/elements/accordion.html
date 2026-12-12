@@ -6,6 +6,7 @@
   {% for item in items %}
   
   {%- assign item_object = item | split: ';' -%}
+  {%- assign item_body = item | remove_first: item_object[0] | remove_first: ';' -%}
   <div class="card">
     <div class="card-header" id="heading-{{ include.id }}-{{ counter }}">
       <h3 class="mb-0 mt-0">
@@ -16,7 +17,7 @@
     </div>
     <div id="collapse-{{ include.id }}-{{ counter }}" class="collapse" aria-labelledby="heading-{{ include.id }}-{{ counter }}" data-parent="#{{ include.id }}">
       <div class="card-body">
-        {{ item_object[1]}}
+        {{ item_body }}
       </div>
     </div>
   </div>

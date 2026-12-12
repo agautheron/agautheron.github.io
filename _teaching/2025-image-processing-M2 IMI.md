@@ -8,6 +8,7 @@ program: "Majeure Image, S8 – M1 Eng."
 date: 2025-09-01
 location: "Lyon, France"
 visible: true
+knowledge: detection_contours
 description: Detection of edges (gradient filters, Canny detector) and of geometric shapes with the Hough transform (lines and circles).
 ---
 

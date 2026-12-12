@@ -10,6 +10,7 @@ date: 2019-10-01
 end_date: 2021-06-16
 location: "Lyon, France"
 visible: true
+knowledge: electronique_numerique
 institution: "ISTR Lyon"
 ---
 The objective of the digital electronics module for audioprosthesists is to provide them with a base of knowledge in electronics. 

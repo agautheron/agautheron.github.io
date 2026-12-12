@@ -8,6 +8,7 @@ program: "Common core ETI/PSM, 4th year (S7)"
 date: 2025-09-01
 location: "Lyon, France"
 visible: true
+knowledge: signaux_aleatoires
 description: Characterization, estimation and filtering of random signals (probability recap, stationarity and ergodicity, power spectral density, noise, estimators, matched filter and Wiener filter).
 ---
 

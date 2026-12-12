@@ -83,7 +83,7 @@ author_profile: true
 <h3 id="{{ inst_slug }}"><i class="fas fa-university"></i> {{ group.name }}</h3>
 {% capture accordion_items %}
 {% for course in group.items %}
-	  {%- assign course_url = course.url | relative_url -%}
+	  {%- if course.knowledge -%}{%- assign course_url = site.knowledge_url | append: course.knowledge | append: "/index.html" -%}{%- else -%}{%- assign course_url = course.url | relative_url -%}{%- endif -%}
 		{{course.title}};<i class="fas fa-university"></i> {{course.institution}}<br><i class="fas fa-solid fa-graduation-cap"></i><em> {{course.year}}, {{course.program}}</em><br><br>{{course.description}}<br><br><a href="{{course_url}}"><i class="fas fa-chalkboard"></i> Course webpage</a>
 {% endfor %}
 {% endcapture %}

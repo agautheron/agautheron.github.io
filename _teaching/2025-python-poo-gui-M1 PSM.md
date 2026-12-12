@@ -8,6 +8,7 @@ program: "PSM, 4th year (I2)"
 date: 2025-09-01
 location: "Lyon, France"
 visible: true
+knowledge: python_avance
 description: Object-oriented programming in Python (classes, special methods, inheritance, unit tests with pytest) and graphical user interfaces with Qt, followed by a group project.
 ---
 

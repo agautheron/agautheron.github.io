@@ -11,6 +11,7 @@ date: 2019-09-30
 end_date: 2022-06-16
 location: "Lyon, France"
 visible: true
+knowledge: traitement_signal
 description: This module aims to provide students with the theoretical basis of signal processing (discrete/continuous signals, fourier transform, sampling, convolution, correlation). 
 ---
 This module aims to provide students with the theoretical basis of signal processing (discrete/continuous signals, fourier transform, sampling, convolution, correlation). 

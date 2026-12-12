@@ -11,6 +11,7 @@ date: 2019-12-30
 end_date: 2023-06-16
 location: "Lyon, France"
 visible: true
+knowledge: capteurs_instrumentation
 description: The aim of the module "Sensors and Instrumentation" is to study the principle of measurement by a sensor (general principles of measurements and sensors, transduction element, conditioning for reading, ...). 
 ---
 

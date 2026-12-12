@@ -8,6 +8,7 @@ program: "PSM, 4th year (S7)"
 date: 2025-09-01
 location: "Lyon, France"
 visible: true
+knowledge: opto_electronique
 description: A technology-oriented overview of optoelectronic components, light sources (LED, LCD) and light detectors (photodiodes, photomultipliers, avalanche photodiodes, photoresistors, solar cells).
 ---
 

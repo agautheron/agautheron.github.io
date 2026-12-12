@@ -8,6 +8,7 @@ program: "Majeure IMI, S9 – M2 Eng."
 date: 2025-09-01
 location: "Lyon, France"
 visible: true
+knowledge: reconstruction_3d
 description: This course introduces the geometry of two views (feature matching, epipolar geometry, rectification) and how it is used to recover the 3D structure of a scene with a stereo pair.
 ---
 
