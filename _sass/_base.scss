@@ -130,6 +130,11 @@ main {
 .main-content {
   grid-column: 1;
   grid-row: 2;
+  min-width: 0;
+
+  @media (max-width: $phone-size) {
+    grid-column: 1 / -1;
+  }
 }
 
 .main-submenu {
