@@ -11,6 +11,8 @@ exclude:
   - LICENSE
   - Gemfile
   - Gemfile.lock
+  - vendor
+  - .bundle
 
 include:
   - _pages
