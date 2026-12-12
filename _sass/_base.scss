@@ -125,6 +125,13 @@ main {
   @media (max-width: $phone-size) {
     grid-column: 1 / -1;
     grid-row: 3;
+
+    // every page body (.main-content, the #main of the single layout, ...)
+    // takes the full width, not the narrow first column of the subgrid
+    > * {
+      grid-column: 1 / -1;
+      min-width: 0;
+    }
   }
 }
 .main-content {
